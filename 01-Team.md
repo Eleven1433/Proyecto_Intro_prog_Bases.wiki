@@ -1,5 +1,5 @@
 # Team Grupo 14 Proyecto Integrador ISPC
-### Sistema de Gestion de Stock de medicamentos - FarmaStock
+### Proyecto ABP de Introducción a la programacion y bases de datos. 
 
 ![](https://github.com/Eleven1433/Proyecto-ISPC-G14/blob/develop/wiki-images/medicamentos.jpg)
 
