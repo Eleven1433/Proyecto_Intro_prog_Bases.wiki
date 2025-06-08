@@ -1,3 +1,6 @@
+# Resumen de Daily Stand-up - Sprint 0
+
+
 Miembro 3: Cesar Ramiro Ruggieri
 Qué hizo/planea hacer:
 
