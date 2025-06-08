@@ -8,5 +8,5 @@
 1. Nicolas Elias Calmucci: Scrum Master, Desarrollador
 1. Juan Ignacio Alonso: Desarrollador
 1. Cesar Ramiro Ruggieri: Desarrollador
-1. Ivan Massimino: Desarrollador
+
 
