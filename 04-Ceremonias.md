@@ -1,7 +1,7 @@
 # Resumen de Daily Stand-up - Sprint 0
 
 
-** Miembro 2: Juan Ignacio Alonso
+## Miembro 2: Juan Ignacio Alonso
 Qué hizo/planea hacer:
 
 Acepté la invitación al repositorio y configuré mi rama personal.
@@ -15,7 +15,7 @@ No tengo bloqueos, pero necesito que Nicolás termine la estructura de carpetas 
 el enlace correcto en el README.
 
 
-** Miembro 3: Cesar Ramiro Ruggieri
+## Miembro 3: Cesar Ramiro Ruggieri
 Qué hizo/planea hacer:
 
 Me asigne las TK del tablero Kanban.
