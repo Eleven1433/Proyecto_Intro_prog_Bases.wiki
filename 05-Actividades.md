@@ -13,7 +13,8 @@ Creación de pagina de wiki de actividades grupales.
 
 Participación en armado de documento y poster para defensa del proyecto.
 
-Participación en armado de diagrama de clase y bases de datos scripts
+Participación en armado de diagrama de clase y bases de datos scripts.
+
 
 ## Miembro 2: Juan Ignacio Alonso
 
@@ -27,7 +28,9 @@ Participación en wiki
 
 Participación en diagrama de clases.
 
-Participación en creación de Base de DatosParticipación en armado de diagrama de clase y bases de datos scripts
+Participación en creación de Base de Datos
+
+Participación en armado de diagrama de clase y bases de datos scripts
 
 ## Miembro 3: Cesar Ramiro Ruggieri
 
