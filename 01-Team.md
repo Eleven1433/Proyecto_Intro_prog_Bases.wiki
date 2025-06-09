@@ -7,4 +7,4 @@
 1. Cesar Ramiro Ruggieri: Desarrollador
 
 
-****Nota: Estructura tomada de Proyecto Integrador
+**Nota:** Estructura tomada de Proyecto Integrador
