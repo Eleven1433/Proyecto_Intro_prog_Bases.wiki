@@ -13,7 +13,7 @@ Creación de pagina de wiki de actividades grupales.
 
 Participación en armado de documento y poster para defensa del proyecto.
 
-Participacin diagrama de clase y bases de datos
+Participación en armado de diagrama de clase y bases de datos scripts
 
 ## Miembro 2: Juan Ignacio Alonso
 
@@ -27,9 +27,7 @@ Participación en wiki
 
 Participación en diagrama de clases.
 
-Participación en creación de Base de Datos
-
-
+Participación en creación de Base de DatosParticipación en armado de diagrama de clase y bases de datos scripts
 
 ## Miembro 3: Cesar Ramiro Ruggieri
 
@@ -43,4 +41,8 @@ Participación en armado de documento y poster para defensa del proyecto.
 
 Participación en wiki
 
-TK del tablero Kanban.
+Participación en armado de diagrama de clase y bases de datos scripts
+
+Revise la segunda versión del README.md.
+
+Participación en armado de diagrama de clase y bases de datos scripts
