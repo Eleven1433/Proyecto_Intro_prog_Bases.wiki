@@ -23,10 +23,10 @@ Estas tareas se asignaron en función de la experiencia previa de cada miembro y
 
 ## Sprint 0 Archivos trabajados
 
-1. Formulario de formación de grupo de trabajo
+1. Organización inicial del grupo de trabajo
 1. Github creación de repositorio de trabajo.
 1. Definición de la idea del proyecto a realizar en Readme.md
-1. Creacion de estructura de Wiki
+1. Creación de estructura de Wiki
 1. Registro de ceremonias
 1. Actividades grupales
 
