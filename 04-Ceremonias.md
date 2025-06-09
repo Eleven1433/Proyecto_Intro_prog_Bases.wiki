@@ -31,7 +31,8 @@ el enlace correcto en el README.
 ## Miembro 3: Cesar Ramiro Ruggieri
 Qué hizo/planea hacer:
 
-Me asigne las TK del tablero Kanban.
+Me asigne las tareas de subida de archivos al repositorio de trabajo, 
+actualizar la wiki, realizar gráficos de diagramas de bases de datos
 
 Hoy pienso resolverlas y actualizar el estado de las mismas.
 
