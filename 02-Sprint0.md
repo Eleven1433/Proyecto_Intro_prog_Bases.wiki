@@ -12,9 +12,7 @@ Las tareas iniciales se distribuyeron de la siguiente manera:
 
 1. **Invitación de miembros:** El responsable del repositorio invitó a todos los integrantes del equipo para asegurar el acceso.
 
-1. **Creación del Kanban:** Se creó un tablero Kanban para organizar y visualizar el flujo de trabajo.
-
-1. **Inicio del README:** El Scrum Master redactó la estructura inicial del archivo README.md, incluyendo la descripción del proyecto y los objetivos generales acorde a la decision de realizar el proyecto de Sistema de Gestion de Stock de medicamentos, FarmaStock.
+1. **Inicio del README:** El Scrum Master redactó la estructura inicial del archivo README.md, incluyendo la descripción del proyecto y los objetivos generales acorde a la decisión de realizar el proyecto de Sistema de Gestión de Usuarios y diseño de base de datos.
 
 1. **Creación de ramas personales:** Cada integrante creó su propia rama para trabajar de forma aislada y evitar conflictos en el código base desde la rama develop donde se registraran los cambios y una vez finalizado el proyecto se realizada el merge con la rama main. 
 
@@ -28,10 +26,7 @@ Estas tareas se asignaron en función de la experiencia previa de cada miembro y
 1. Formulario de formación de grupo de trabajo
 1. Github creación de repositorio de trabajo.
 1. Definición de la idea del proyecto a realizar en Readme.md
-1. Armado de proyecto Kanban
-1. Creacion de TK (historias de usuarios grupales e individuales).
-1. Asignación de TK 
 1. Creacion de estructura de Wiki
 1. Registro de ceremonias
+1. Actividades grupales
 
-Tomado de la wiki de Proyecto Integrador
